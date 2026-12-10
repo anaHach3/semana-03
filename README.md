@@ -4,8 +4,6 @@ Entregável 3 de **Desenvolvimento de Interfaces Dinâmicas e Reativas**, feito 
 
 App de cafeteria com **React + Tailwind CSS**: um contador de copos de água com `useState`, um cardápio com **pedido**, **total**, **feedback visual** ao adicionar e um **checkout com validação**.
 
-> **Trabalho em dupla:** este entregável é complementar ao de **Gabriel Januth Souza**. Como o professor pediu, fizemos a atividade em dupla e cada um construiu a própria versão, com tema, dados e identidade visual diferentes (aqui, tudo em turquesa).
-
 ## Como rodar
 
 ```bash
